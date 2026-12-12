@@ -11,6 +11,8 @@ Captions never come early or late, because nothing is estimated.
 
 No API keys. No uploads. Your voice never leaves your computer.
 
+![VoiceoverSync demo](assets/demo.gif)
+
 ## What it makes
 
 From one voiceover file you get:
